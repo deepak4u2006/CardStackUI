@@ -1,0 +1,430 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		082C2730AB597D5693930D64 /* CardStackUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 910EA735E1BEC9EAF36FCE06 /* CardStackUITests.swift */; };
+		1C29F9AD8E7221D79CF6BE46 /* CardCarouselView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C07FEE5D6664A4F39F3C8C27 /* CardCarouselView.swift */; };
+		539044D6F1151340695C6F44 /* CardStackUIApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = DDBDECE2603AB72B476191C9 /* CardStackUIApp.swift */; };
+		97E93CA3E49B4BCB1C3D7E45 /* FintechTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 27FFD76E9E69985FC0513BEF /* FintechTheme.swift */; };
+		C9C0FFAAE389E26ECDE3E569 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 0591AD8C607B9DB7439F5E4B /* Assets.xcassets */; };
+		EB5C8CEDAB20110A45FC6774 /* Money.swift in Sources */ = {isa = PBXBuildFile; fileRef = 015776B4C4245D212B5C8BDF /* Money.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		DACBA69E2E9C3C0233049089 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 6B037FD2624815190298B18E /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = E646036B784F46231A8405CB;
+			remoteInfo = CardStackUI;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		015776B4C4245D212B5C8BDF /* Money.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Money.swift; sourceTree = "<group>"; };
+		0591AD8C607B9DB7439F5E4B /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		27FFD76E9E69985FC0513BEF /* FintechTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FintechTheme.swift; sourceTree = "<group>"; };
+		910EA735E1BEC9EAF36FCE06 /* CardStackUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CardStackUITests.swift; sourceTree = "<group>"; };
+		C07FEE5D6664A4F39F3C8C27 /* CardCarouselView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CardCarouselView.swift; sourceTree = "<group>"; };
+		C84C4E3C17CAC825A7E5D996 /* CardStackUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = CardStackUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		DDBDECE2603AB72B476191C9 /* CardStackUIApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CardStackUIApp.swift; sourceTree = "<group>"; };
+		E19816C59ECEBA8C9CDE5012 /* CardStackUI.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = CardStackUI.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		095B80C1251F42D33EDA87A2 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				C07FEE5D6664A4F39F3C8C27 /* CardCarouselView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		549209844673AC82D659E6A7 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				E19816C59ECEBA8C9CDE5012 /* CardStackUI.app */,
+				C84C4E3C17CAC825A7E5D996 /* CardStackUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		54BF40FCF652E20E054B4852 /* CardStackUITests */ = {
+			isa = PBXGroup;
+			children = (
+				910EA735E1BEC9EAF36FCE06 /* CardStackUITests.swift */,
+			);
+			path = CardStackUITests;
+			sourceTree = "<group>";
+		};
+		89BA14AE994B563B0FB0561D /* CardStackUI */ = {
+			isa = PBXGroup;
+			children = (
+				0591AD8C607B9DB7439F5E4B /* Assets.xcassets */,
+				DDBDECE2603AB72B476191C9 /* CardStackUIApp.swift */,
+				27FFD76E9E69985FC0513BEF /* FintechTheme.swift */,
+				015776B4C4245D212B5C8BDF /* Money.swift */,
+				095B80C1251F42D33EDA87A2 /* Views */,
+			);
+			path = CardStackUI;
+			sourceTree = "<group>";
+		};
+		F8764423570E14474A424C6C = {
+			isa = PBXGroup;
+			children = (
+				89BA14AE994B563B0FB0561D /* CardStackUI */,
+				54BF40FCF652E20E054B4852 /* CardStackUITests */,
+				549209844673AC82D659E6A7 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		94505A1689C23CCDD2E76E7B /* CardStackUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 07815BEFED2001941EBDA6AA /* Build configuration list for PBXNativeTarget "CardStackUITests" */;
+			buildPhases = (
+				89EF5FF543077678850EF650 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				B4FC3047DE6C86BD084E7C3F /* PBXTargetDependency */,
+			);
+			name = CardStackUITests;
+			packageProductDependencies = (
+			);
+			productName = CardStackUITests;
+			productReference = C84C4E3C17CAC825A7E5D996 /* CardStackUITests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		E646036B784F46231A8405CB /* CardStackUI */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4B8930760F973D1C61173135 /* Build configuration list for PBXNativeTarget "CardStackUI" */;
+			buildPhases = (
+				96FA0AB498D71EA1B5A2D5B1 /* Sources */,
+				C725DA7ED0838BBAB7E13E1B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = CardStackUI;
+			packageProductDependencies = (
+			);
+			productName = CardStackUI;
+			productReference = E19816C59ECEBA8C9CDE5012 /* CardStackUI.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		6B037FD2624815190298B18E /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					94505A1689C23CCDD2E76E7B = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+					E646036B784F46231A8405CB = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = DC218CDCFC045EE84424CDBC /* Build configuration list for PBXProject "CardStackUI" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = F8764423570E14474A424C6C;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 549209844673AC82D659E6A7 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				E646036B784F46231A8405CB /* CardStackUI */,
+				94505A1689C23CCDD2E76E7B /* CardStackUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		C725DA7ED0838BBAB7E13E1B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C9C0FFAAE389E26ECDE3E569 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		89EF5FF543077678850EF650 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				082C2730AB597D5693930D64 /* CardStackUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		96FA0AB498D71EA1B5A2D5B1 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1C29F9AD8E7221D79CF6BE46 /* CardCarouselView.swift in Sources */,
+				539044D6F1151340695C6F44 /* CardStackUIApp.swift in Sources */,
+				97E93CA3E49B4BCB1C3D7E45 /* FintechTheme.swift in Sources */,
+				EB5C8CEDAB20110A45FC6774 /* Money.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		B4FC3047DE6C86BD084E7C3F /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = E646036B784F46231A8405CB /* CardStackUI */;
+			targetProxy = DACBA69E2E9C3C0233049089 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		24CE9714EBE6A36B9CCF8E14 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.deepak.portfolio.CardStackUITests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/CardStackUI.app/CardStackUI";
+			};
+			name = Debug;
+		};
+		30AE1CDE79E5AF91129756B0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		7AEB872434E51709BE6C31A8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.deepak.portfolio.CardStackUITests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/CardStackUI.app/CardStackUI";
+			};
+			name = Release;
+		};
+		8CE3D1E3AC34E28713011DBB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.deepak.portfolio.cardstackui;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		DDDAAE36FC7B7EE07B359669 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		E8F5F45FB2AF96664DCFFD43 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.deepak.portfolio.cardstackui;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		07815BEFED2001941EBDA6AA /* Build configuration list for PBXNativeTarget "CardStackUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				24CE9714EBE6A36B9CCF8E14 /* Debug */,
+				7AEB872434E51709BE6C31A8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		4B8930760F973D1C61173135 /* Build configuration list for PBXNativeTarget "CardStackUI" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8CE3D1E3AC34E28713011DBB /* Debug */,
+				E8F5F45FB2AF96664DCFFD43 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		DC218CDCFC045EE84424CDBC /* Build configuration list for PBXProject "CardStackUI" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				30AE1CDE79E5AF91129756B0 /* Debug */,
+				DDDAAE36FC7B7EE07B359669 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 6B037FD2624815190298B18E /* Project object */;
+}
